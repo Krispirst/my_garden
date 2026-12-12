@@ -1,5 +1,5 @@
 ---
 title: Welcome to My Garden
 ---
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+Hello there, traveler! Welcome to my digital garden. 
+ 
