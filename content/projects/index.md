@@ -2,8 +2,6 @@
 title: My Projects
 ---
 
-Законченые прэкты:
+Projects:
 
-
-Проэкты над которыми я работаю: 
-
+[[home lab|My home lab and services I host]]
