@@ -1,5 +1,5 @@
 ---
 title: Test
 ---
-test paget
+test page 
  
